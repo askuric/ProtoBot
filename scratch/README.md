@@ -34,5 +34,5 @@ to load the extension for you.
 
 ## Example
 
-`protobot-example.sb3`: green flag drives a short route and draws a square, the
+`protobot-example.sb3`: green flag sets medium speed, drives a short route and draws a square, the
 sprite turns with the robot's heading, space stops the robot.
